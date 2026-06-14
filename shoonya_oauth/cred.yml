@@ -1,0 +1,6 @@
+Access_token:  #it will be auto picked after running test_oauth.py
+Account_ID: FN221320
+Secret_Code: YOUR_SECRET_CODE_HERE   # Get this from trade.shoonya.com > Profile > API
+UID: FN221320
+client_id: d4b2e54436ae201d782a08ea7f67fca9
+oauth_url: https://api.shoonya.com/NorenWeb/authorize/oauth

@@ -1,0 +1,3 @@
+date,strategy,direction,entry_spot,exit_spot,premium,exit_reason,t1_hit,pnl_pts,opt_pnl_rs,result,month
+2026-04-30,S10_SCALP,UP,23899.05,23956.3,95.6,T1_EXIT,True,23.9,1553.5,WIN,2026-04
+2026-05-13,S10_SCALP,UP,23468.6,23518.0,93.87,T1_EXIT,True,23.47,1525.39,WIN,2026-05

@@ -1,0 +1,70 @@
+2026-06-07 12:47:47,441  INFO      optionking.main — =================================================================
+2026-06-07 12:47:47,442  INFO      optionking.main —   OptionKing Live Bot — 4 Active Strategies
+2026-06-07 12:47:47,442  INFO      optionking.main —   Strategies   : ['S1_ORB', 'S2_VWAP', 'S3_RANGE', 'S10_SCALP']
+2026-06-07 12:47:47,442  INFO      optionking.main —   Instruments  : ['NIFTY', 'BANKNIFTY', 'AXISBANK', 'SUNPHARMA', 'HDFCBANK']
+2026-06-07 12:47:47,442  INFO      optionking.main —   Lot sizes    : Nifty=65  BankNifty=30
+2026-06-07 12:47:47,442  INFO      optionking.main —   Capital      : ₹100,000
+2026-06-07 12:47:47,442  INFO      optionking.main —   Max trades/day: 2  |  Max daily loss: 3.0%
+2026-06-07 12:47:47,442  INFO      optionking.main — =================================================================
+2026-06-07 12:47:47,442  INFO      optionking.risk — Daily risk counters reset. Max loss: ₹3000  Max trades: 2
+2026-06-07 12:48:24,621  INFO      optionking.main — =================================================================
+2026-06-07 12:48:24,621  INFO      optionking.main —   OptionKing Live Bot — 4 Active Strategies
+2026-06-07 12:48:24,621  INFO      optionking.main —   Strategies   : ['S1_ORB', 'S2_VWAP', 'S3_RANGE', 'S10_SCALP']
+2026-06-07 12:48:24,621  INFO      optionking.main —   Instruments  : ['NIFTY', 'BANKNIFTY', 'AXISBANK', 'SUNPHARMA', 'HDFCBANK']
+2026-06-07 12:48:24,621  INFO      optionking.main —   Lot sizes    : Nifty=65  BankNifty=30
+2026-06-07 12:48:24,621  INFO      optionking.main —   Capital      : ₹100,000
+2026-06-07 12:48:24,621  INFO      optionking.main —   Max trades/day: 2  |  Max daily loss: 3.0%
+2026-06-07 12:48:24,621  INFO      optionking.main — =================================================================
+2026-06-07 12:48:24,621  INFO      optionking.risk — Daily risk counters reset. Max loss: ₹3000  Max trades: 2
+2026-06-07 12:48:25,553  ERROR     yfinance — $^NSEI: possibly delisted; no price data found  (60m 2026-06-07 -> 2026-06-08)
+2026-06-07 12:48:25,562  ERROR     yfinance — 
+1 Failed download:
+2026-06-07 12:48:25,562  ERROR     yfinance — ['^NSEI']: possibly delisted; no price data found  (60m 2026-06-07 -> 2026-06-08)
+2026-06-07 12:48:25,842  ERROR     yfinance — $^NSEI: possibly delisted; no price data found  (60m 2026-06-07 -> 2026-06-08)
+2026-06-07 12:48:25,845  ERROR     yfinance — 
+1 Failed download:
+2026-06-07 12:48:25,846  ERROR     yfinance — ['^NSEI']: possibly delisted; no price data found  (60m 2026-06-07 -> 2026-06-08)
+2026-06-07 12:48:26,128  ERROR     yfinance — $^NSEBANK: possibly delisted; no price data found  (60m 2026-06-07 -> 2026-06-08)
+2026-06-07 12:48:26,137  ERROR     yfinance — 
+1 Failed download:
+2026-06-07 12:48:26,138  ERROR     yfinance — ['^NSEBANK']: possibly delisted; no price data found  (60m 2026-06-07 -> 2026-06-08)
+2026-06-07 12:48:26,370  ERROR     yfinance — $AXISBANK.NS: possibly delisted; no price data found  (60m 2026-06-07 -> 2026-06-08)
+2026-06-07 12:48:26,374  ERROR     yfinance — 
+1 Failed download:
+2026-06-07 12:48:26,374  ERROR     yfinance — ['AXISBANK.NS']: possibly delisted; no price data found  (60m 2026-06-07 -> 2026-06-08)
+2026-06-07 12:48:26,595  ERROR     yfinance — $SUNPHARMA.NS: possibly delisted; no price data found  (60m 2026-06-07 -> 2026-06-08)
+2026-06-07 12:48:26,598  ERROR     yfinance — 
+1 Failed download:
+2026-06-07 12:48:26,598  ERROR     yfinance — ['SUNPHARMA.NS']: possibly delisted; no price data found  (60m 2026-06-07 -> 2026-06-08)
+2026-06-07 12:48:26,926  ERROR     yfinance — $HDFCBANK.NS: possibly delisted; no price data found  (60m 2026-06-07 -> 2026-06-08)
+2026-06-07 12:48:26,929  ERROR     yfinance — 
+1 Failed download:
+2026-06-07 12:48:26,929  ERROR     yfinance — ['HDFCBANK.NS']: possibly delisted; no price data found  (60m 2026-06-07 -> 2026-06-08)
+2026-06-07 12:48:27,159  ERROR     yfinance — $^NSEI: possibly delisted; no price data found  (60m 2026-06-07 -> 2026-06-08)
+2026-06-07 12:48:27,167  ERROR     yfinance — 
+1 Failed download:
+2026-06-07 12:48:27,167  ERROR     yfinance — ['^NSEI']: possibly delisted; no price data found  (60m 2026-06-07 -> 2026-06-08)
+2026-06-07 12:48:27,545  ERROR     yfinance — $^NSEBANK: possibly delisted; no price data found  (60m 2026-06-07 -> 2026-06-08)
+2026-06-07 12:48:27,551  ERROR     yfinance — 
+1 Failed download:
+2026-06-07 12:48:27,551  ERROR     yfinance — ['^NSEBANK']: possibly delisted; no price data found  (60m 2026-06-07 -> 2026-06-08)
+2026-06-07 12:48:28,043  ERROR     yfinance — $AXISBANK.NS: possibly delisted; no price data found  (60m 2026-06-07 -> 2026-06-08)
+2026-06-07 12:48:28,048  ERROR     yfinance — 
+1 Failed download:
+2026-06-07 12:48:28,048  ERROR     yfinance — ['AXISBANK.NS']: possibly delisted; no price data found  (60m 2026-06-07 -> 2026-06-08)
+2026-06-07 12:48:28,279  ERROR     yfinance — $SUNPHARMA.NS: possibly delisted; no price data found  (60m 2026-06-07 -> 2026-06-08)
+2026-06-07 12:48:28,282  ERROR     yfinance — 
+1 Failed download:
+2026-06-07 12:48:28,283  ERROR     yfinance — ['SUNPHARMA.NS']: possibly delisted; no price data found  (60m 2026-06-07 -> 2026-06-08)
+2026-06-07 12:48:28,529  ERROR     yfinance — $HDFCBANK.NS: possibly delisted; no price data found  (60m 2026-06-07 -> 2026-06-08)
+2026-06-07 12:48:28,535  ERROR     yfinance — 
+1 Failed download:
+2026-06-07 12:48:28,535  ERROR     yfinance — ['HDFCBANK.NS']: possibly delisted; no price data found  (60m 2026-06-07 -> 2026-06-08)
+2026-06-07 12:48:28,760  ERROR     yfinance — $^NSEI: possibly delisted; no price data found  (5m 2026-06-07 -> 2026-06-08)
+2026-06-07 12:48:28,771  ERROR     yfinance — 
+1 Failed download:
+2026-06-07 12:48:28,771  ERROR     yfinance — ['^NSEI']: possibly delisted; no price data found  (5m 2026-06-07 -> 2026-06-08)
+2026-06-07 12:48:29,063  ERROR     yfinance — $^NSEBANK: possibly delisted; no price data found  (5m 2026-06-07 -> 2026-06-08)
+2026-06-07 12:48:29,065  ERROR     yfinance — 
+1 Failed download:
+2026-06-07 12:48:29,066  ERROR     yfinance — ['^NSEBANK']: possibly delisted; no price data found  (5m 2026-06-07 -> 2026-06-08)

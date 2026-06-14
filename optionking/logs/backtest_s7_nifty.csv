@@ -1,0 +1,2 @@
+date,skipped,gap_pct,gap_direction,direction,option_type,itm_strike,entry_time,exit_time,entry_spot,exit_spot,spot_move_pts,vix_prev,vix_today,opt_premium,opt_sl_price,opt_pnl_pts,opt_pnl_rs,exit_reason,result,duration_min
+2026-04-30,False,-0.71,down,SHORT,PE,23900,09:30,09:35,23874.1,23908.9,-34.8,17.44,18.46,104.45,83.56,-20.89,-522.25,SL,LOSS,5

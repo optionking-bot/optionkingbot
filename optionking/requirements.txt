@@ -1,0 +1,5 @@
+NorenRestApiPy
+pandas
+numpy
+pyotp
+websocket-client

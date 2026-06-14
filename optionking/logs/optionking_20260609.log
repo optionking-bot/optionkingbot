@@ -1,0 +1,10 @@
+2026-06-09 21:22:11,106  INFO      optionking.main — =================================================================
+2026-06-09 21:22:11,106  INFO      optionking.main —   OptionKing Live Bot — 4 Active Strategies
+2026-06-09 21:22:11,106  INFO      optionking.main —   Strategies   : ['S1_ORB', 'S2_VWAP', 'S3_RANGE', 'S10_SCALP']
+2026-06-09 21:22:11,106  INFO      optionking.main —   Instruments  : ['NIFTY', 'BANKNIFTY', 'AXISBANK', 'SUNPHARMA', 'HDFCBANK']
+2026-06-09 21:22:11,106  INFO      optionking.main —   Lot sizes    : Nifty=65  BankNifty=30
+2026-06-09 21:22:11,106  INFO      optionking.main —   Capital      : ₹100,000
+2026-06-09 21:22:11,106  INFO      optionking.main —   Max trades/day: 2  |  Max daily loss: 3.0%
+2026-06-09 21:22:11,106  INFO      optionking.main — =================================================================
+2026-06-09 21:22:11,106  INFO      optionking.risk — Daily risk counters reset. Max loss: ₹3000  Max trades: 2
+2026-06-09 21:22:11,106  INFO      optionking.main — [21:22:11] Square-off time — exiting all open positions.

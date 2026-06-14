@@ -1,0 +1,402 @@
+2026-06-10 10:21:37,055  INFO      optionking.main — =================================================================
+2026-06-10 10:21:37,055  INFO      optionking.main —   OptionKing Live Bot — 4 Active Strategies
+2026-06-10 10:21:37,055  INFO      optionking.main —   Strategies   : ['S1_ORB', 'S2_VWAP', 'S3_RANGE', 'S10_SCALP']
+2026-06-10 10:21:37,055  INFO      optionking.main —   Instruments  : ['NIFTY', 'BANKNIFTY', 'AXISBANK', 'SUNPHARMA', 'HDFCBANK']
+2026-06-10 10:21:37,055  INFO      optionking.main —   Lot sizes    : Nifty=65  BankNifty=30
+2026-06-10 10:21:37,055  INFO      optionking.main —   Capital      : ₹100,000
+2026-06-10 10:21:37,055  INFO      optionking.main —   Max trades/day: 2  |  Max daily loss: 3.0%
+2026-06-10 10:21:37,055  INFO      optionking.main — =================================================================
+2026-06-10 10:21:37,055  INFO      optionking.risk — Daily risk counters reset. Max loss: ₹3000  Max trades: 2
+2026-06-10 10:21:37,055  INFO      optionking.auth — Using stored OAuth access token
+2026-06-10 10:21:37,055  INFO      optionking.auth — Authenticated via OAuth as FN221320
+2026-06-10 10:21:37,265  INFO      optionking.s1_orb — S1 NIFTY OR range 420.6 outside [35, 150] — skip day
+2026-06-10 10:21:37,472  INFO      optionking.s1_orb — S1 BANKNIFTY OR range 310.8 outside [75, 200] — skip day
+2026-06-10 10:21:37,691  INFO      optionking.s1_orb — S1 AXISBANK OR range 19.8 outside [75, 200] — skip day
+2026-06-10 10:21:37,908  INFO      optionking.s1_orb — S1 SUNPHARMA OR range 12.8 outside [75, 200] — skip day
+2026-06-10 10:21:38,115  INFO      optionking.s1_orb — S1 HDFCBANK OR range 9.1 outside [75, 200] — skip day
+2026-06-10 10:22:41,022  INFO      optionking.main — =================================================================
+2026-06-10 10:22:41,022  INFO      optionking.main —   OptionKing Live Bot — 4 Active Strategies
+2026-06-10 10:22:41,022  INFO      optionking.main —   Strategies   : ['S1_ORB', 'S2_VWAP', 'S3_RANGE', 'S10_SCALP']
+2026-06-10 10:22:41,022  INFO      optionking.main —   Instruments  : ['NIFTY', 'BANKNIFTY', 'AXISBANK', 'SUNPHARMA', 'HDFCBANK']
+2026-06-10 10:22:41,022  INFO      optionking.main —   Lot sizes    : Nifty=65  BankNifty=30
+2026-06-10 10:22:41,022  INFO      optionking.main —   Capital      : ₹100,000
+2026-06-10 10:22:41,022  INFO      optionking.main —   Max trades/day: 2  |  Max daily loss: 3.0%
+2026-06-10 10:22:41,022  INFO      optionking.main — =================================================================
+2026-06-10 10:22:41,022  INFO      optionking.risk — Daily risk counters reset. Max loss: ₹3000  Max trades: 2
+2026-06-10 10:22:41,023  INFO      optionking.auth — Using stored OAuth access token
+2026-06-10 10:22:41,023  INFO      optionking.auth — Authenticated via OAuth as FN221320
+2026-06-10 10:22:41,240  INFO      optionking.s1_orb — S1 NIFTY OR range 420.6 outside [35, 150] — skip day
+2026-06-10 10:22:41,469  INFO      optionking.s1_orb — S1 BANKNIFTY OR range 310.8 outside [75, 200] — skip day
+2026-06-10 10:22:41,709  INFO      optionking.s1_orb — S1 AXISBANK OR range 19.8 outside [75, 200] — skip day
+2026-06-10 10:22:41,957  INFO      optionking.s1_orb — S1 SUNPHARMA OR range 12.8 outside [75, 200] — skip day
+2026-06-10 10:22:42,191  INFO      optionking.s1_orb — S1 HDFCBANK OR range 9.1 outside [75, 200] — skip day
+2026-06-10 10:26:48,457  INFO      optionking.main — =================================================================
+2026-06-10 10:26:48,457  INFO      optionking.main —   OptionKing Live Bot — 4 Active Strategies
+2026-06-10 10:26:48,457  INFO      optionking.main —   Strategies   : ['S1_ORB', 'S2_VWAP', 'S3_RANGE', 'S10_SCALP']
+2026-06-10 10:26:48,457  INFO      optionking.main —   Instruments  : ['NIFTY', 'BANKNIFTY', 'AXISBANK', 'SUNPHARMA', 'HDFCBANK']
+2026-06-10 10:26:48,457  INFO      optionking.main —   Lot sizes    : Nifty=65  BankNifty=30
+2026-06-10 10:26:48,457  INFO      optionking.main —   Capital      : ₹100,000
+2026-06-10 10:26:48,457  INFO      optionking.main —   Max trades/day: 2  |  Max daily loss: 3.0%
+2026-06-10 10:26:48,457  INFO      optionking.main — =================================================================
+2026-06-10 10:26:48,457  INFO      optionking.risk — Daily risk counters reset. Max loss: ₹3000  Max trades: 2
+2026-06-10 10:26:48,458  INFO      optionking.auth — Using stored OAuth access token
+2026-06-10 10:26:48,458  INFO      optionking.auth — Authenticated via OAuth as FN221320
+2026-06-10 10:26:48,677  INFO      optionking.s1_orb — S1 NIFTY OR range 420.6 outside [35, 150] — skip day
+2026-06-10 10:26:48,888  INFO      optionking.s1_orb — S1 BANKNIFTY OR range 310.8 outside [75, 200] — skip day
+2026-06-10 10:26:49,115  INFO      optionking.s1_orb — S1 AXISBANK OR range 19.8 outside [75, 200] — skip day
+2026-06-10 10:26:49,333  INFO      optionking.s1_orb — S1 SUNPHARMA OR range 12.8 outside [75, 200] — skip day
+2026-06-10 10:26:49,550  INFO      optionking.s1_orb — S1 HDFCBANK OR range 9.1 outside [75, 200] — skip day
+2026-06-10 11:17:36,221  INFO      optionking.s3_range — S3 NIFTY FH: high=70025.2 low=69592.0 range=433.2 bias=bullish
+2026-06-10 11:17:36,331  INFO      optionking.s3_range — S3 BANKNIFTY: middle bias (close=55386.8 mid=55285.9) — skip day
+2026-06-10 11:17:36,445  INFO      optionking.s3_range — S3 AXISBANK FH range 25.7 < 120 — skip day
+2026-06-10 11:17:36,557  INFO      optionking.s3_range — S3 SUNPHARMA FH range 19.9 < 120 — skip day
+2026-06-10 11:17:36,658  INFO      optionking.s3_range — S3 HDFCBANK FH range 9.1 < 120 — skip day
+2026-06-10 11:17:36,986  INFO      optionking.s3_range — S3 NIFTY FH: high=70025.2 low=69592.0 range=433.2 bias=bullish
+2026-06-10 11:17:37,093  INFO      optionking.s3_range — S3 BANKNIFTY: middle bias (close=55386.8 mid=55285.9) — skip day
+2026-06-10 11:17:37,195  INFO      optionking.s3_range — S3 AXISBANK FH range 25.7 < 120 — skip day
+2026-06-10 11:17:37,303  INFO      optionking.s3_range — S3 SUNPHARMA FH range 19.9 < 120 — skip day
+2026-06-10 11:17:37,416  INFO      optionking.s3_range — S3 HDFCBANK FH range 9.1 < 120 — skip day
+2026-06-10 11:17:47,645  INFO      optionking.s3_range — S3 NIFTY FH: high=70025.2 low=69592.0 range=433.2 bias=bullish
+2026-06-10 11:17:47,763  INFO      optionking.s3_range — S3 BANKNIFTY: middle bias (close=55386.8 mid=55285.9) — skip day
+2026-06-10 11:17:47,882  INFO      optionking.s3_range — S3 AXISBANK FH range 25.7 < 120 — skip day
+2026-06-10 11:17:48,010  INFO      optionking.s3_range — S3 SUNPHARMA FH range 19.9 < 120 — skip day
+2026-06-10 11:17:48,132  INFO      optionking.s3_range — S3 HDFCBANK FH range 9.1 < 120 — skip day
+2026-06-10 11:32:04,798  INFO      optionking.s10_scalp — S10 Scalp signal HDFCBANK: CE | VWAP=740.4 RSI=57.3 EMA9=740.2 EMA21=740.0
+2026-06-10 11:32:04,800  INFO      optionking.main — [11:32:02] *** SIGNAL: S10_SCALP | HDFCBANK ***
+2026-06-10 11:32:05,040  ERROR     optionking.main — Error in S10_SCALP for HDFCBANK: module 'config' has no attribute 'TOP_N_STRIKES'
+Traceback (most recent call last):
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/main.py", line 114, in run
+    pos = order_manager.enter_trade(signal)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/order_manager.py", line 101, in enter_trade
+    chain  = get_option_chain(signal.instrument, expiry)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/market_data.py", line 80, in get_option_chain
+    count=config.TOP_N_STRIKES // 2,  # count on each side
+          ^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'config' has no attribute 'TOP_N_STRIKES'
+2026-06-10 11:32:05,634  INFO      optionking.s10_scalp — S10 Scalp signal HDFCBANK: CE | VWAP=740.4 RSI=57.3 EMA9=740.2 EMA21=740.0
+2026-06-10 11:32:05,634  INFO      optionking.main — [11:32:03] *** SIGNAL: S10_SCALP | HDFCBANK ***
+2026-06-10 11:32:05,885  ERROR     optionking.main — Error in S10_SCALP for HDFCBANK: module 'config' has no attribute 'TOP_N_STRIKES'
+Traceback (most recent call last):
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/main.py", line 114, in run
+    pos = order_manager.enter_trade(signal)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/order_manager.py", line 101, in enter_trade
+    chain  = get_option_chain(signal.instrument, expiry)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/market_data.py", line 80, in get_option_chain
+    count=config.TOP_N_STRIKES // 2,  # count on each side
+          ^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'config' has no attribute 'TOP_N_STRIKES'
+2026-06-10 11:32:17,243  INFO      optionking.s10_scalp — S10 Scalp signal HDFCBANK: CE | VWAP=740.4 RSI=57.3 EMA9=740.2 EMA21=740.0
+2026-06-10 11:32:17,243  INFO      optionking.main — [11:32:15] *** SIGNAL: S10_SCALP | HDFCBANK ***
+2026-06-10 11:32:17,474  ERROR     optionking.main — Error in S10_SCALP for HDFCBANK: module 'config' has no attribute 'TOP_N_STRIKES'
+Traceback (most recent call last):
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/main.py", line 114, in run
+    pos = order_manager.enter_trade(signal)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/order_manager.py", line 101, in enter_trade
+    chain  = get_option_chain(signal.instrument, expiry)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/market_data.py", line 80, in get_option_chain
+    count=config.TOP_N_STRIKES // 2,  # count on each side
+          ^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'config' has no attribute 'TOP_N_STRIKES'
+2026-06-10 11:33:07,051  INFO      optionking.s10_scalp — S10 Scalp signal HDFCBANK: CE | VWAP=740.4 RSI=55.4 EMA9=740.1 EMA21=740.0
+2026-06-10 11:33:07,052  INFO      optionking.main — [11:33:05] *** SIGNAL: S10_SCALP | HDFCBANK ***
+2026-06-10 11:33:07,295  ERROR     optionking.main — Error in S10_SCALP for HDFCBANK: module 'config' has no attribute 'TOP_N_STRIKES'
+Traceback (most recent call last):
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/main.py", line 114, in run
+    pos = order_manager.enter_trade(signal)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/order_manager.py", line 101, in enter_trade
+    chain  = get_option_chain(signal.instrument, expiry)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/market_data.py", line 80, in get_option_chain
+    count=config.TOP_N_STRIKES // 2,  # count on each side
+          ^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'config' has no attribute 'TOP_N_STRIKES'
+2026-06-10 11:33:07,787  INFO      optionking.s10_scalp — S10 Scalp signal HDFCBANK: CE | VWAP=740.4 RSI=55.4 EMA9=740.1 EMA21=740.0
+2026-06-10 11:33:07,788  INFO      optionking.main — [11:33:05] *** SIGNAL: S10_SCALP | HDFCBANK ***
+2026-06-10 11:33:08,031  ERROR     optionking.main — Error in S10_SCALP for HDFCBANK: module 'config' has no attribute 'TOP_N_STRIKES'
+Traceback (most recent call last):
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/main.py", line 114, in run
+    pos = order_manager.enter_trade(signal)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/order_manager.py", line 101, in enter_trade
+    chain  = get_option_chain(signal.instrument, expiry)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/market_data.py", line 80, in get_option_chain
+    count=config.TOP_N_STRIKES // 2,  # count on each side
+          ^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'config' has no attribute 'TOP_N_STRIKES'
+2026-06-10 11:33:19,465  INFO      optionking.s10_scalp — S10 Scalp signal HDFCBANK: CE | VWAP=740.4 RSI=55.4 EMA9=740.1 EMA21=740.0
+2026-06-10 11:33:19,466  INFO      optionking.main — [11:33:17] *** SIGNAL: S10_SCALP | HDFCBANK ***
+2026-06-10 11:33:19,738  ERROR     optionking.main — Error in S10_SCALP for HDFCBANK: module 'config' has no attribute 'TOP_N_STRIKES'
+Traceback (most recent call last):
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/main.py", line 114, in run
+    pos = order_manager.enter_trade(signal)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/order_manager.py", line 101, in enter_trade
+    chain  = get_option_chain(signal.instrument, expiry)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/market_data.py", line 80, in get_option_chain
+    count=config.TOP_N_STRIKES // 2,  # count on each side
+          ^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'config' has no attribute 'TOP_N_STRIKES'
+2026-06-10 11:34:09,367  INFO      optionking.s10_scalp — S10 Scalp signal HDFCBANK: CE | VWAP=740.4 RSI=54.9 EMA9=740.1 EMA21=739.9
+2026-06-10 11:34:09,368  INFO      optionking.main — [11:34:07] *** SIGNAL: S10_SCALP | HDFCBANK ***
+2026-06-10 11:34:09,626  ERROR     optionking.main — Error in S10_SCALP for HDFCBANK: module 'config' has no attribute 'TOP_N_STRIKES'
+Traceback (most recent call last):
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/main.py", line 114, in run
+    pos = order_manager.enter_trade(signal)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/order_manager.py", line 101, in enter_trade
+    chain  = get_option_chain(signal.instrument, expiry)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/market_data.py", line 80, in get_option_chain
+    count=config.TOP_N_STRIKES // 2,  # count on each side
+          ^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'config' has no attribute 'TOP_N_STRIKES'
+2026-06-10 11:34:10,039  INFO      optionking.s10_scalp — S10 Scalp signal HDFCBANK: CE | VWAP=740.4 RSI=54.9 EMA9=740.1 EMA21=739.9
+2026-06-10 11:34:10,040  INFO      optionking.main — [11:34:08] *** SIGNAL: S10_SCALP | HDFCBANK ***
+2026-06-10 11:34:10,306  ERROR     optionking.main — Error in S10_SCALP for HDFCBANK: module 'config' has no attribute 'TOP_N_STRIKES'
+Traceback (most recent call last):
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/main.py", line 114, in run
+    pos = order_manager.enter_trade(signal)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/order_manager.py", line 101, in enter_trade
+    chain  = get_option_chain(signal.instrument, expiry)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/market_data.py", line 80, in get_option_chain
+    count=config.TOP_N_STRIKES // 2,  # count on each side
+          ^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'config' has no attribute 'TOP_N_STRIKES'
+2026-06-10 11:34:21,676  INFO      optionking.s10_scalp — S10 Scalp signal HDFCBANK: CE | VWAP=740.4 RSI=54.9 EMA9=740.1 EMA21=739.9
+2026-06-10 11:34:21,676  INFO      optionking.main — [11:34:19] *** SIGNAL: S10_SCALP | HDFCBANK ***
+2026-06-10 11:34:21,921  ERROR     optionking.main — Error in S10_SCALP for HDFCBANK: module 'config' has no attribute 'TOP_N_STRIKES'
+Traceback (most recent call last):
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/main.py", line 114, in run
+    pos = order_manager.enter_trade(signal)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/order_manager.py", line 101, in enter_trade
+    chain  = get_option_chain(signal.instrument, expiry)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/market_data.py", line 80, in get_option_chain
+    count=config.TOP_N_STRIKES // 2,  # count on each side
+          ^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'config' has no attribute 'TOP_N_STRIKES'
+2026-06-10 12:40:01,243  INFO      optionking.s10_scalp — S10 Scalp signal NIFTY: PE | VWAP=nan RSI=46.3 EMA9=69936.9 EMA21=69937.9
+2026-06-10 12:40:01,244  INFO      optionking.main — [12:40:00] *** SIGNAL: S10_SCALP | NIFTY ***
+2026-06-10 12:40:01,478  ERROR     optionking.main — Error in S10_SCALP for NIFTY: module 'config' has no attribute 'TOP_N_STRIKES'
+Traceback (most recent call last):
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/main.py", line 114, in run
+    pos = order_manager.enter_trade(signal)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/order_manager.py", line 101, in enter_trade
+    chain  = get_option_chain(signal.instrument, expiry)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/market_data.py", line 80, in get_option_chain
+    count=config.TOP_N_STRIKES // 2,  # count on each side
+          ^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'config' has no attribute 'TOP_N_STRIKES'
+2026-06-10 12:40:04,443  INFO      optionking.s10_scalp — S10 Scalp signal NIFTY: PE | VWAP=nan RSI=46.3 EMA9=69936.9 EMA21=69937.9
+2026-06-10 12:40:04,443  INFO      optionking.main — [12:40:03] *** SIGNAL: S10_SCALP | NIFTY ***
+2026-06-10 12:40:04,688  ERROR     optionking.main — Error in S10_SCALP for NIFTY: module 'config' has no attribute 'TOP_N_STRIKES'
+Traceback (most recent call last):
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/main.py", line 114, in run
+    pos = order_manager.enter_trade(signal)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/order_manager.py", line 101, in enter_trade
+    chain  = get_option_chain(signal.instrument, expiry)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/market_data.py", line 80, in get_option_chain
+    count=config.TOP_N_STRIKES // 2,  # count on each side
+          ^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'config' has no attribute 'TOP_N_STRIKES'
+2026-06-10 12:40:12,798  INFO      optionking.s10_scalp — S10 Scalp signal NIFTY: PE | VWAP=nan RSI=46.3 EMA9=69936.9 EMA21=69937.9
+2026-06-10 12:40:12,799  INFO      optionking.main — [12:40:11] *** SIGNAL: S10_SCALP | NIFTY ***
+2026-06-10 12:40:13,046  ERROR     optionking.main — Error in S10_SCALP for NIFTY: module 'config' has no attribute 'TOP_N_STRIKES'
+Traceback (most recent call last):
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/main.py", line 114, in run
+    pos = order_manager.enter_trade(signal)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/order_manager.py", line 101, in enter_trade
+    chain  = get_option_chain(signal.instrument, expiry)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/market_data.py", line 80, in get_option_chain
+    count=config.TOP_N_STRIKES // 2,  # count on each side
+          ^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'config' has no attribute 'TOP_N_STRIKES'
+2026-06-10 12:41:03,725  INFO      optionking.s10_scalp — S10 Scalp signal NIFTY: PE | VWAP=nan RSI=46.3 EMA9=69936.9 EMA21=69937.9
+2026-06-10 12:41:03,725  INFO      optionking.main — [12:41:02] *** SIGNAL: S10_SCALP | NIFTY ***
+2026-06-10 12:41:03,975  ERROR     optionking.main — Error in S10_SCALP for NIFTY: module 'config' has no attribute 'TOP_N_STRIKES'
+Traceback (most recent call last):
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/main.py", line 114, in run
+    pos = order_manager.enter_trade(signal)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/order_manager.py", line 101, in enter_trade
+    chain  = get_option_chain(signal.instrument, expiry)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/market_data.py", line 80, in get_option_chain
+    count=config.TOP_N_STRIKES // 2,  # count on each side
+          ^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'config' has no attribute 'TOP_N_STRIKES'
+2026-06-10 12:41:06,512  INFO      optionking.s10_scalp — S10 Scalp signal NIFTY: PE | VWAP=nan RSI=46.3 EMA9=69936.9 EMA21=69937.9
+2026-06-10 12:41:06,513  INFO      optionking.main — [12:41:05] *** SIGNAL: S10_SCALP | NIFTY ***
+2026-06-10 12:41:06,755  ERROR     optionking.main — Error in S10_SCALP for NIFTY: module 'config' has no attribute 'TOP_N_STRIKES'
+Traceback (most recent call last):
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/main.py", line 114, in run
+    pos = order_manager.enter_trade(signal)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/order_manager.py", line 101, in enter_trade
+    chain  = get_option_chain(signal.instrument, expiry)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/market_data.py", line 80, in get_option_chain
+    count=config.TOP_N_STRIKES // 2,  # count on each side
+          ^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'config' has no attribute 'TOP_N_STRIKES'
+2026-06-10 12:41:14,718  INFO      optionking.s10_scalp — S10 Scalp signal NIFTY: PE | VWAP=nan RSI=46.3 EMA9=69936.9 EMA21=69937.9
+2026-06-10 12:41:14,718  INFO      optionking.main — [12:41:13] *** SIGNAL: S10_SCALP | NIFTY ***
+2026-06-10 12:41:14,969  ERROR     optionking.main — Error in S10_SCALP for NIFTY: module 'config' has no attribute 'TOP_N_STRIKES'
+Traceback (most recent call last):
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/main.py", line 114, in run
+    pos = order_manager.enter_trade(signal)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/order_manager.py", line 101, in enter_trade
+    chain  = get_option_chain(signal.instrument, expiry)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/market_data.py", line 80, in get_option_chain
+    count=config.TOP_N_STRIKES // 2,  # count on each side
+          ^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'config' has no attribute 'TOP_N_STRIKES'
+2026-06-10 12:44:09,874  INFO      optionking.s10_scalp — S10 Scalp signal BANKNIFTY: PE | VWAP=nan RSI=39.8 EMA9=55421.7 EMA21=55422.5
+2026-06-10 12:44:09,875  INFO      optionking.main — [12:44:08] *** SIGNAL: S10_SCALP | BANKNIFTY ***
+2026-06-10 12:44:10,129  ERROR     optionking.main — Error in S10_SCALP for BANKNIFTY: module 'config' has no attribute 'TOP_N_STRIKES'
+Traceback (most recent call last):
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/main.py", line 114, in run
+    pos = order_manager.enter_trade(signal)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/order_manager.py", line 101, in enter_trade
+    chain  = get_option_chain(signal.instrument, expiry)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/market_data.py", line 80, in get_option_chain
+    count=config.TOP_N_STRIKES // 2,  # count on each side
+          ^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'config' has no attribute 'TOP_N_STRIKES'
+2026-06-10 12:44:12,121  INFO      optionking.s10_scalp — S10 Scalp signal BANKNIFTY: PE | VWAP=nan RSI=39.8 EMA9=55421.7 EMA21=55422.5
+2026-06-10 12:44:12,122  INFO      optionking.main — [12:44:10] *** SIGNAL: S10_SCALP | BANKNIFTY ***
+2026-06-10 12:44:12,368  ERROR     optionking.main — Error in S10_SCALP for BANKNIFTY: module 'config' has no attribute 'TOP_N_STRIKES'
+Traceback (most recent call last):
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/main.py", line 114, in run
+    pos = order_manager.enter_trade(signal)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/order_manager.py", line 101, in enter_trade
+    chain  = get_option_chain(signal.instrument, expiry)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/market_data.py", line 80, in get_option_chain
+    count=config.TOP_N_STRIKES // 2,  # count on each side
+          ^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'config' has no attribute 'TOP_N_STRIKES'
+2026-06-10 12:44:20,284  INFO      optionking.s10_scalp — S10 Scalp signal BANKNIFTY: PE | VWAP=nan RSI=39.8 EMA9=55421.7 EMA21=55422.5
+2026-06-10 12:44:20,284  INFO      optionking.main — [12:44:19] *** SIGNAL: S10_SCALP | BANKNIFTY ***
+2026-06-10 12:44:20,533  ERROR     optionking.main — Error in S10_SCALP for BANKNIFTY: module 'config' has no attribute 'TOP_N_STRIKES'
+Traceback (most recent call last):
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/main.py", line 114, in run
+    pos = order_manager.enter_trade(signal)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/order_manager.py", line 101, in enter_trade
+    chain  = get_option_chain(signal.instrument, expiry)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/market_data.py", line 80, in get_option_chain
+    count=config.TOP_N_STRIKES // 2,  # count on each side
+          ^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'config' has no attribute 'TOP_N_STRIKES'
+2026-06-10 12:45:12,237  INFO      optionking.s10_scalp — S10 Scalp signal BANKNIFTY: PE | VWAP=nan RSI=39.0 EMA9=55419.9 EMA21=55421.7
+2026-06-10 12:45:12,239  INFO      optionking.main — [12:45:10] *** SIGNAL: S10_SCALP | BANKNIFTY ***
+2026-06-10 12:45:12,483  ERROR     optionking.main — Error in S10_SCALP for BANKNIFTY: module 'config' has no attribute 'TOP_N_STRIKES'
+Traceback (most recent call last):
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/main.py", line 114, in run
+    pos = order_manager.enter_trade(signal)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/order_manager.py", line 101, in enter_trade
+    chain  = get_option_chain(signal.instrument, expiry)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/market_data.py", line 80, in get_option_chain
+    count=config.TOP_N_STRIKES // 2,  # count on each side
+          ^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'config' has no attribute 'TOP_N_STRIKES'
+2026-06-10 12:45:14,034  INFO      optionking.s10_scalp — S10 Scalp signal BANKNIFTY: PE | VWAP=nan RSI=39.0 EMA9=55419.9 EMA21=55421.7
+2026-06-10 12:45:14,034  INFO      optionking.main — [12:45:12] *** SIGNAL: S10_SCALP | BANKNIFTY ***
+2026-06-10 12:45:14,270  ERROR     optionking.main — Error in S10_SCALP for BANKNIFTY: module 'config' has no attribute 'TOP_N_STRIKES'
+Traceback (most recent call last):
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/main.py", line 114, in run
+    pos = order_manager.enter_trade(signal)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/order_manager.py", line 101, in enter_trade
+    chain  = get_option_chain(signal.instrument, expiry)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/market_data.py", line 80, in get_option_chain
+    count=config.TOP_N_STRIKES // 2,  # count on each side
+          ^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'config' has no attribute 'TOP_N_STRIKES'
+2026-06-10 12:45:22,798  INFO      optionking.s10_scalp — S10 Scalp signal BANKNIFTY: PE | VWAP=nan RSI=39.0 EMA9=55419.9 EMA21=55421.7
+2026-06-10 12:45:22,798  INFO      optionking.main — [12:45:21] *** SIGNAL: S10_SCALP | BANKNIFTY ***
+2026-06-10 12:45:23,032  ERROR     optionking.main — Error in S10_SCALP for BANKNIFTY: module 'config' has no attribute 'TOP_N_STRIKES'
+Traceback (most recent call last):
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/main.py", line 114, in run
+    pos = order_manager.enter_trade(signal)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/order_manager.py", line 101, in enter_trade
+    chain  = get_option_chain(signal.instrument, expiry)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/market_data.py", line 80, in get_option_chain
+    count=config.TOP_N_STRIKES // 2,  # count on each side
+          ^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'config' has no attribute 'TOP_N_STRIKES'
+2026-06-10 12:46:14,170  INFO      optionking.s10_scalp — S10 Scalp signal BANKNIFTY: PE | VWAP=nan RSI=39.0 EMA9=55419.9 EMA21=55421.7
+2026-06-10 12:46:14,170  INFO      optionking.main — [12:46:13] *** SIGNAL: S10_SCALP | BANKNIFTY ***
+2026-06-10 12:46:14,402  ERROR     optionking.main — Error in S10_SCALP for BANKNIFTY: module 'config' has no attribute 'TOP_N_STRIKES'
+Traceback (most recent call last):
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/main.py", line 114, in run
+    pos = order_manager.enter_trade(signal)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/order_manager.py", line 101, in enter_trade
+    chain  = get_option_chain(signal.instrument, expiry)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/market_data.py", line 80, in get_option_chain
+    count=config.TOP_N_STRIKES // 2,  # count on each side
+          ^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'config' has no attribute 'TOP_N_STRIKES'
+2026-06-10 12:46:15,930  INFO      optionking.s10_scalp — S10 Scalp signal BANKNIFTY: PE | VWAP=nan RSI=39.0 EMA9=55419.9 EMA21=55421.7
+2026-06-10 12:46:15,930  INFO      optionking.main — [12:46:14] *** SIGNAL: S10_SCALP | BANKNIFTY ***
+2026-06-10 12:46:16,184  ERROR     optionking.main — Error in S10_SCALP for BANKNIFTY: module 'config' has no attribute 'TOP_N_STRIKES'
+Traceback (most recent call last):
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/main.py", line 114, in run
+    pos = order_manager.enter_trade(signal)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/order_manager.py", line 101, in enter_trade
+    chain  = get_option_chain(signal.instrument, expiry)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/market_data.py", line 80, in get_option_chain
+    count=config.TOP_N_STRIKES // 2,  # count on each side
+          ^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'config' has no attribute 'TOP_N_STRIKES'
+2026-06-10 12:46:24,698  INFO      optionking.s10_scalp — S10 Scalp signal BANKNIFTY: PE | VWAP=nan RSI=39.0 EMA9=55419.9 EMA21=55421.7
+2026-06-10 12:46:24,698  INFO      optionking.main — [12:46:23] *** SIGNAL: S10_SCALP | BANKNIFTY ***
+2026-06-10 12:46:24,946  ERROR     optionking.main — Error in S10_SCALP for BANKNIFTY: module 'config' has no attribute 'TOP_N_STRIKES'
+Traceback (most recent call last):
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/main.py", line 114, in run
+    pos = order_manager.enter_trade(signal)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/order_manager.py", line 101, in enter_trade
+    chain  = get_option_chain(signal.instrument, expiry)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/market_data.py", line 80, in get_option_chain
+    count=config.TOP_N_STRIKES // 2,  # count on each side
+          ^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'config' has no attribute 'TOP_N_STRIKES'
+2026-06-10 13:04:55,983  INFO      optionking.main — =================================================================
+2026-06-10 13:04:55,983  INFO      optionking.main —   OptionKing Live Bot — 4 Active Strategies
+2026-06-10 13:04:55,983  INFO      optionking.main —   Strategies   : ['S1_ORB', 'S2_VWAP', 'S3_RANGE', 'S10_SCALP']
+2026-06-10 13:04:55,983  INFO      optionking.main —   Instruments  : ['NIFTY', 'BANKNIFTY', 'AXISBANK', 'SUNPHARMA', 'HDFCBANK']
+2026-06-10 13:04:55,983  INFO      optionking.main —   Lot sizes    : Nifty=65  BankNifty=30
+2026-06-10 13:04:55,983  INFO      optionking.main —   Capital      : ₹100,000
+2026-06-10 13:04:55,983  INFO      optionking.main —   Max trades/day: 2  |  Max daily loss: 3.0%
+2026-06-10 13:04:55,983  INFO      optionking.main — =================================================================
+2026-06-10 13:04:55,983  INFO      optionking.risk — Daily risk counters reset. Max loss: ₹3000  Max trades: 2
+2026-06-10 13:04:55,984  INFO      optionking.auth — Using stored OAuth access token
+2026-06-10 13:04:55,984  INFO      optionking.auth — Authenticated via OAuth as FN221320
+2026-06-10 13:52:31,462  INFO      optionking.s10_scalp — S10 Scalp signal BANKNIFTY: PE | VWAP=nan RSI=44.1 EMA9=55445.6 EMA21=55448.3
+2026-06-10 13:52:31,463  INFO      optionking.main — [13:52:30] *** SIGNAL: S10_SCALP | BANKNIFTY ***
+2026-06-10 13:52:31,724  ERROR     optionking.main — Error in S10_SCALP for BANKNIFTY: module 'config' has no attribute 'TOP_N_STRIKES'
+Traceback (most recent call last):
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/main.py", line 114, in run
+    pos = order_manager.enter_trade(signal)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/order_manager.py", line 116, in enter_trade
+    chain  = get_option_chain(signal.instrument, expiry)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/market_data.py", line 80, in get_option_chain
+    count=config.TOP_N_STRIKES // 2,  # count on each side
+          ^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'config' has no attribute 'TOP_N_STRIKES'
+2026-06-10 13:53:33,681  INFO      optionking.s10_scalp — S10 Scalp signal BANKNIFTY: PE | VWAP=nan RSI=45.7 EMA9=55448.8 EMA21=55449.7
+2026-06-10 13:53:33,681  INFO      optionking.main — [13:53:32] *** SIGNAL: S10_SCALP | BANKNIFTY ***
+2026-06-10 13:53:33,921  ERROR     optionking.main — Error in S10_SCALP for BANKNIFTY: module 'config' has no attribute 'TOP_N_STRIKES'
+Traceback (most recent call last):
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/main.py", line 114, in run
+    pos = order_manager.enter_trade(signal)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/order_manager.py", line 116, in enter_trade
+    chain  = get_option_chain(signal.instrument, expiry)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/market_data.py", line 80, in get_option_chain
+    count=config.TOP_N_STRIKES // 2,  # count on each side
+          ^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'config' has no attribute 'TOP_N_STRIKES'
+2026-06-10 13:54:35,878  INFO      optionking.s10_scalp — S10 Scalp signal BANKNIFTY: PE | VWAP=nan RSI=46.1 EMA9=55449.6 EMA21=55450.1
+2026-06-10 13:54:35,879  INFO      optionking.main — [13:54:34] *** SIGNAL: S10_SCALP | BANKNIFTY ***
+2026-06-10 13:54:36,126  ERROR     optionking.main — Error in S10_SCALP for BANKNIFTY: module 'config' has no attribute 'TOP_N_STRIKES'
+Traceback (most recent call last):
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/main.py", line 114, in run
+    pos = order_manager.enter_trade(signal)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/order_manager.py", line 116, in enter_trade
+    chain  = get_option_chain(signal.instrument, expiry)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/market_data.py", line 80, in get_option_chain
+    count=config.TOP_N_STRIKES // 2,  # count on each side
+          ^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'config' has no attribute 'TOP_N_STRIKES'
+2026-06-10 15:20:04,515  INFO      optionking.main — [15:20:04] Square-off time — exiting all open positions.
+2026-06-10 15:20:05,728  INFO      optionking.main — [15:20:05] Square-off time — exiting all open positions.
+2026-06-10 15:20:15,049  INFO      optionking.main — [15:20:15] Square-off time — exiting all open positions.
+2026-06-10 15:20:48,620  INFO      optionking.main — [15:20:48] Square-off time — exiting all open positions.

@@ -1,0 +1,3 @@
+date,strategy,direction,gap_pct,vix_prev,vix_today,entry_spot,exit_spot,premium,exit_reason,t1_hit,pnl_pts,opt_pnl_rs,result,month
+2026-04-02,S7_EXPIRY,DOWN,-1.41,25.0,25.5,22234.5,22300.6,111.17,SL,False,-30.24,-755.96,LOSS,2026-04
+2026-04-30,S7_EXPIRY,DOWN,-0.65,17.4,18.5,23828.7,23899.75,119.14,SL,False,-32.41,-810.15,LOSS,2026-04

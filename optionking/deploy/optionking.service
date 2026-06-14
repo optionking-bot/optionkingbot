@@ -1,0 +1,19 @@
+[Unit]
+Description=OptionKing Trading Bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/opt/optionking
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/opt/optionking/venv/bin/python3 main.py
+ExecStop=/bin/kill -SIGTERM $MAINPID
+Restart=on-failure
+RestartSec=10
+StandardOutput=append:/opt/optionking/logs/bot_stdout_%Y%m%d.log
+StandardError=append:/opt/optionking/logs/bot_stderr_%Y%m%d.log
+
+[Install]
+WantedBy=multi-user.target

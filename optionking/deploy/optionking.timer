@@ -1,0 +1,12 @@
+[Unit]
+Description=Start OptionKing at 08:00 IST weekdays
+
+[Timer]
+# IST = UTC+5:30, so 08:00 IST = 02:30 UTC
+OnCalendar=Mon..Fri 02:30:00 UTC
+# Stop bot at 15:35 IST = 10:05 UTC
+OnCalendar=Mon..Fri 10:05:00 UTC
+Persistent=true
+
+[Install]
+WantedBy=timers.target

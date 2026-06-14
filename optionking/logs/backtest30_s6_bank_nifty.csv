@@ -1,0 +1,4 @@
+date,strategy,direction,entry_spot,exit_spot,premium,exit_reason,t1_hit,pnl_pts,opt_pnl_rs,result,month
+2026-05-14,S6_PDH,UP,53389.1,54217.7,213.56,FORCE_EXIT,True,292.57,4388.6,WIN,2026-05
+2026-05-22,S6_PDH,UP,54046.95,54152.2,216.19,FORCE_EXIT,False,52.62,789.38,WIN,2026-05
+2026-05-29,S6_PDH,DOWN,54861.65,54364.6,219.45,FORCE_EXIT,True,212.04,3180.63,WIN,2026-05

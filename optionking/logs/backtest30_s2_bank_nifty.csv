@@ -1,0 +1,2 @@
+date,strategy,direction,entry_spot,exit_spot,premium,exit_reason,t1_hit,pnl_pts,opt_pnl_rs,result,month
+2026-05-15,S2_VWAP,DOWN,54087.3,53628.3,216.35,T1_EXIT,True,108.17,3245.25,WIN,2026-05

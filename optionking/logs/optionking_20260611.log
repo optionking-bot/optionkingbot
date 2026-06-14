@@ -1,0 +1,219 @@
+2026-06-11 09:02:10,416  INFO      optionking.main — =================================================================
+2026-06-11 09:02:10,416  INFO      optionking.main —   OptionKing Live Bot — 4 Active Strategies
+2026-06-11 09:02:10,416  INFO      optionking.main —   Strategies   : ['S1_ORB', 'S2_VWAP', 'S3_RANGE', 'S10_SCALP']
+2026-06-11 09:02:10,416  INFO      optionking.main —   Instruments  : ['NIFTY', 'BANKNIFTY', 'AXISBANK', 'SUNPHARMA', 'HDFCBANK']
+2026-06-11 09:02:10,416  INFO      optionking.main —   Lot sizes    : Nifty=65  BankNifty=30
+2026-06-11 09:02:10,416  INFO      optionking.main —   Capital      : ₹100,000
+2026-06-11 09:02:10,416  INFO      optionking.main —   Max trades/day: 2  |  Max daily loss: 3.0%
+2026-06-11 09:02:10,416  INFO      optionking.main — =================================================================
+2026-06-11 09:02:10,416  INFO      optionking.risk — Daily risk counters reset. Max loss: ₹3000  Max trades: 2
+2026-06-11 09:30:10,686  INFO      optionking.auth — Using stored OAuth access token
+2026-06-11 09:30:10,686  INFO      optionking.auth — Authenticated via OAuth as FN221320
+2026-06-11 09:46:50,065  INFO      optionking.main — =================================================================
+2026-06-11 09:46:50,065  INFO      optionking.main —   OptionKing Live Bot — 4 Active Strategies
+2026-06-11 09:46:50,065  INFO      optionking.main —   Strategies   : ['S1_ORB', 'S2_VWAP', 'S3_RANGE', 'S10_SCALP']
+2026-06-11 09:46:50,065  INFO      optionking.main —   Instruments  : ['NIFTY', 'BANKNIFTY', 'AXISBANK', 'SUNPHARMA', 'HDFCBANK']
+2026-06-11 09:46:50,065  INFO      optionking.main —   Lot sizes    : Nifty=65  BankNifty=30
+2026-06-11 09:46:50,065  INFO      optionking.main —   Capital      : ₹100,000
+2026-06-11 09:46:50,065  INFO      optionking.main —   Max trades/day: 2  |  Max daily loss: 3.0%
+2026-06-11 09:46:50,066  INFO      optionking.main — =================================================================
+2026-06-11 09:46:50,066  INFO      optionking.risk — Daily risk counters reset. Max loss: ₹3000  Max trades: 2
+2026-06-11 09:46:50,066  INFO      optionking.auth — Using stored OAuth access token
+2026-06-11 09:46:50,066  INFO      optionking.auth — Authenticated via OAuth as FN221320
+2026-06-11 10:12:15,588  INFO      optionking.main — =================================================================
+2026-06-11 10:12:15,588  INFO      optionking.main —   OptionKing Live Bot — 4 Active Strategies
+2026-06-11 10:12:15,588  INFO      optionking.main —   Strategies   : ['S1_ORB', 'S2_VWAP', 'S3_RANGE', 'S10_SCALP']
+2026-06-11 10:12:15,588  INFO      optionking.main —   Instruments  : ['NIFTY', 'BANKNIFTY', 'AXISBANK', 'SUNPHARMA', 'HDFCBANK']
+2026-06-11 10:12:15,588  INFO      optionking.main —   Lot sizes    : Nifty=65  BankNifty=30
+2026-06-11 10:12:15,588  INFO      optionking.main —   Capital      : ₹100,000
+2026-06-11 10:12:15,588  INFO      optionking.main —   Max trades/day: 2  |  Max daily loss: 3.0%
+2026-06-11 10:12:15,588  INFO      optionking.main — =================================================================
+2026-06-11 10:12:15,588  INFO      optionking.risk — Daily risk counters reset. Max loss: ₹3000  Max trades: 2
+2026-06-11 10:12:15,588  INFO      optionking.auth — Using stored OAuth access token
+2026-06-11 10:12:15,588  INFO      optionking.auth — Authenticated via OAuth as FN221320
+2026-06-11 10:15:26,793  INFO      optionking.s1_orb — S1 NIFTY ORB: high=23172.8 low=23072.0 range=100.8 bias=up
+2026-06-11 10:15:27,222  INFO      optionking.s1_orb — S1 BANKNIFTY OR range 558.7 outside [75, 200] — skip day
+2026-06-11 10:15:27,424  INFO      optionking.s1_orb — S1 AXISBANK OR range 17.7 outside [75, 200] — skip day
+2026-06-11 10:15:27,624  INFO      optionking.s1_orb — S1 SUNPHARMA OR range 16.2 outside [75, 200] — skip day
+2026-06-11 10:15:27,841  INFO      optionking.s1_orb — S1 HDFCBANK OR range 5.9 outside [75, 200] — skip day
+2026-06-11 10:20:46,349  INFO      optionking.s1_orb — S1 ORB NIFTY CE signal: close=23180.7 ORH=23172.8 ORL=23072.0 bias=up
+2026-06-11 10:20:46,350  INFO      optionking.main — [10:20:46] *** SIGNAL: S1_ORB | NIFTY ***
+2026-06-11 10:20:46,576  ERROR     optionking.main — Error in S1_ORB for NIFTY: module 'config' has no attribute 'TOP_N_STRIKES'
+Traceback (most recent call last):
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/main.py", line 114, in run
+    pos = order_manager.enter_trade(signal)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/order_manager.py", line 116, in enter_trade
+    chain  = get_option_chain(signal.instrument, expiry)
+  File "/Users/pur82536/SHARE-MAHARAJA/optionking/market_data.py", line 83, in get_option_chain
+    count=config.TOP_N_STRIKES // 2,  # count on each side
+          ^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'config' has no attribute 'TOP_N_STRIKES'
+2026-06-11 10:21:29,807  INFO      optionking.main — =================================================================
+2026-06-11 10:21:29,807  INFO      optionking.main —   OptionKing Live Bot — 4 Active Strategies
+2026-06-11 10:21:29,807  INFO      optionking.main —   Strategies   : ['S1_ORB', 'S2_VWAP', 'S3_RANGE', 'S10_SCALP']
+2026-06-11 10:21:29,807  INFO      optionking.main —   Instruments  : ['NIFTY', 'BANKNIFTY', 'AXISBANK', 'SUNPHARMA', 'HDFCBANK']
+2026-06-11 10:21:29,807  INFO      optionking.main —   Lot sizes    : Nifty=65  BankNifty=30
+2026-06-11 10:21:29,807  INFO      optionking.main —   Capital      : ₹100,000
+2026-06-11 10:21:29,807  INFO      optionking.main —   Max trades/day: 2  |  Max daily loss: 3.0%
+2026-06-11 10:21:29,807  INFO      optionking.main — =================================================================
+2026-06-11 10:21:29,807  INFO      optionking.risk — Daily risk counters reset. Max loss: ₹3000  Max trades: 2
+2026-06-11 10:21:29,807  INFO      optionking.auth — Using stored OAuth access token
+2026-06-11 10:21:29,808  INFO      optionking.auth — Authenticated via OAuth as FN221320
+2026-06-11 10:21:29,992  INFO      optionking.s1_orb — S1 NIFTY ORB: high=23172.8 low=23072.0 range=100.8 bias=up
+2026-06-11 10:21:30,248  INFO      optionking.s1_orb — S1 ORB NIFTY CE signal: close=23180.7 ORH=23172.8 ORL=23072.0 bias=up
+2026-06-11 10:21:30,248  INFO      optionking.main — [10:21:29] *** SIGNAL: S1_ORB | NIFTY ***
+2026-06-11 10:21:30,623  ERROR     optionking.market_data — get_option_chain failed for NIFTY 11JUN26
+2026-06-11 10:21:30,623  ERROR     optionking.orders — Empty option chain for NIFTY
+2026-06-11 10:21:30,866  INFO      optionking.s1_orb — S1 BANKNIFTY OR range 558.7 outside [75, 200] — skip day
+2026-06-11 10:21:31,299  INFO      optionking.s1_orb — S1 AXISBANK OR range 17.7 outside [75, 200] — skip day
+2026-06-11 10:21:31,780  INFO      optionking.s1_orb — S1 SUNPHARMA OR range 16.2 outside [75, 200] — skip day
+2026-06-11 10:21:32,174  INFO      optionking.s1_orb — S1 HDFCBANK OR range 5.9 outside [75, 200] — skip day
+2026-06-11 10:26:06,116  INFO      optionking.main — =================================================================
+2026-06-11 10:26:06,116  INFO      optionking.main —   OptionKing Live Bot — 4 Active Strategies
+2026-06-11 10:26:06,116  INFO      optionking.main —   Strategies   : ['S1_ORB', 'S2_VWAP', 'S3_RANGE', 'S10_SCALP']
+2026-06-11 10:26:06,116  INFO      optionking.main —   Instruments  : ['NIFTY', 'BANKNIFTY', 'AXISBANK', 'SUNPHARMA', 'HDFCBANK']
+2026-06-11 10:26:06,116  INFO      optionking.main —   Lot sizes    : Nifty=65  BankNifty=30
+2026-06-11 10:26:06,116  INFO      optionking.main —   Capital      : ₹100,000
+2026-06-11 10:26:06,116  INFO      optionking.main —   Max trades/day: 2  |  Max daily loss: 3.0%
+2026-06-11 10:26:06,116  INFO      optionking.main — =================================================================
+2026-06-11 10:26:06,116  INFO      optionking.risk — Daily risk counters reset. Max loss: ₹3000  Max trades: 2
+2026-06-11 10:26:06,117  INFO      optionking.auth — Using stored OAuth access token
+2026-06-11 10:26:06,117  INFO      optionking.auth — Authenticated via OAuth as FN221320
+2026-06-11 10:26:06,262  INFO      optionking.s1_orb — S1 NIFTY ORB: high=23172.8 low=23072.0 range=100.8 bias=up
+2026-06-11 10:26:06,699  INFO      optionking.s1_orb — S1 BANKNIFTY OR range 558.7 outside [75, 200] — skip day
+2026-06-11 10:26:07,140  INFO      optionking.s1_orb — S1 AXISBANK OR range 17.7 outside [75, 200] — skip day
+2026-06-11 10:26:07,581  INFO      optionking.s1_orb — S1 SUNPHARMA OR range 16.2 outside [75, 200] — skip day
+2026-06-11 10:26:08,059  INFO      optionking.s1_orb — S1 HDFCBANK OR range 5.9 outside [75, 200] — skip day
+2026-06-11 10:27:11,508  INFO      optionking.s1_orb — S1 ORB NIFTY CE signal: close=23191.7 ORH=23172.8 ORL=23072.0 bias=up
+2026-06-11 10:27:11,508  INFO      optionking.main — [10:27:11] *** SIGNAL: S1_ORB | NIFTY ***
+2026-06-11 10:27:21,733  ERROR     optionking.orders — BUY order failed for NIFTY16JUN26C23200: None
+2026-06-11 10:29:25,272  INFO      optionking.main — =================================================================
+2026-06-11 10:29:25,272  INFO      optionking.main —   OptionKing Live Bot — 4 Active Strategies
+2026-06-11 10:29:25,272  INFO      optionking.main —   Strategies   : ['S1_ORB', 'S2_VWAP', 'S3_RANGE', 'S10_SCALP']
+2026-06-11 10:29:25,272  INFO      optionking.main —   Instruments  : ['NIFTY', 'BANKNIFTY', 'AXISBANK', 'SUNPHARMA', 'HDFCBANK']
+2026-06-11 10:29:25,272  INFO      optionking.main —   Lot sizes    : Nifty=65  BankNifty=30
+2026-06-11 10:29:25,272  INFO      optionking.main —   Capital      : ₹100,000
+2026-06-11 10:29:25,272  INFO      optionking.main —   Max trades/day: 2  |  Max daily loss: 3.0%
+2026-06-11 10:29:25,272  INFO      optionking.main — =================================================================
+2026-06-11 10:29:25,272  INFO      optionking.risk — Daily risk counters reset. Max loss: ₹3000  Max trades: 2
+2026-06-11 10:29:25,273  INFO      optionking.auth — Using stored OAuth access token
+2026-06-11 10:29:25,273  INFO      optionking.auth — Authenticated via OAuth as FN221320
+2026-06-11 10:29:25,508  INFO      optionking.s1_orb — S1 NIFTY ORB: high=23172.8 low=23072.0 range=100.8 bias=up
+2026-06-11 10:29:25,685  INFO      optionking.s1_orb — S1 ORB NIFTY CE signal: close=23196.8 ORH=23172.8 ORL=23072.0 bias=up
+2026-06-11 10:29:25,686  INFO      optionking.main — [10:29:25] *** SIGNAL: S1_ORB | NIFTY ***
+2026-06-11 10:29:35,820  INFO      optionking.orders — BUY NIFTY16JUN26C23200 qty=65 price=161.40 SL=112.98 Target=209.82 [S1_ORB] OrderID=26061100136472
+2026-06-11 10:29:35,829  INFO      optionking.risk — Trade opened. Trades today: 1 / 2
+2026-06-11 10:29:35,829  INFO      optionking.main — [10:29:25] Trade opened: NIFTY16JUN26C23200 CE qty=65
+2026-06-11 10:29:36,023  INFO      optionking.s1_orb — S1 BANKNIFTY OR range 558.7 outside [75, 200] — skip day
+2026-06-11 10:29:36,424  INFO      optionking.s1_orb — S1 AXISBANK OR range 17.7 outside [75, 200] — skip day
+2026-06-11 10:29:36,898  INFO      optionking.s1_orb — S1 SUNPHARMA OR range 16.2 outside [75, 200] — skip day
+2026-06-11 10:29:37,373  INFO      optionking.s1_orb — S1 HDFCBANK OR range 5.9 outside [75, 200] — skip day
+2026-06-11 10:33:32,318  INFO      optionking.main — =================================================================
+2026-06-11 10:33:32,318  INFO      optionking.main —   OptionKing Live Bot — 4 Active Strategies
+2026-06-11 10:33:32,318  INFO      optionking.main —   Strategies   : ['S1_ORB', 'S2_VWAP', 'S3_RANGE', 'S10_SCALP']
+2026-06-11 10:33:32,318  INFO      optionking.main —   Instruments  : ['NIFTY', 'BANKNIFTY', 'AXISBANK', 'SUNPHARMA', 'HDFCBANK']
+2026-06-11 10:33:32,318  INFO      optionking.main —   Lot sizes    : Nifty=65  BankNifty=30
+2026-06-11 10:33:32,319  INFO      optionking.main —   Capital      : ₹100,000
+2026-06-11 10:33:32,319  INFO      optionking.main —   Max trades/day: 2  |  Max daily loss: 3.0%
+2026-06-11 10:33:32,319  INFO      optionking.main — =================================================================
+2026-06-11 10:33:32,319  INFO      optionking.risk — Daily risk counters reset. Max loss: ₹3000  Max trades: 2
+2026-06-11 10:33:32,319  INFO      optionking.auth — Using stored OAuth access token
+2026-06-11 10:33:32,319  INFO      optionking.auth — Authenticated via OAuth as FN221320
+2026-06-11 10:33:32,584  INFO      optionking.s1_orb — S1 NIFTY ORB: high=23172.8 low=23072.0 range=100.8 bias=up
+2026-06-11 10:33:33,015  INFO      optionking.s1_orb — S1 BANKNIFTY OR range 558.7 outside [75, 200] — skip day
+2026-06-11 10:33:33,460  INFO      optionking.s1_orb — S1 AXISBANK OR range 17.7 outside [75, 200] — skip day
+2026-06-11 10:33:33,892  INFO      optionking.s1_orb — S1 SUNPHARMA OR range 16.2 outside [75, 200] — skip day
+2026-06-11 10:33:34,298  INFO      optionking.s1_orb — S1 HDFCBANK OR range 5.9 outside [75, 200] — skip day
+2026-06-11 10:37:50,041  INFO      optionking.s1_orb — S1 ORB NIFTY CE signal: close=23193.8 ORH=23172.8 ORL=23072.0 bias=up
+2026-06-11 10:37:50,041  INFO      optionking.main — [10:37:49] *** SIGNAL: S1_ORB | NIFTY ***
+2026-06-11 10:38:00,434  INFO      optionking.orders — BUY NIFTY16JUN26C23200 qty=65 price=154.40 SL=108.08 Target=200.72 [S1_ORB] OrderID=26061100145277
+2026-06-11 10:38:00,453  INFO      optionking.risk — Trade opened. Trades today: 1 / 2
+2026-06-11 10:38:00,453  INFO      optionking.main — [10:37:49] Trade opened: NIFTY16JUN26C23200 CE qty=65
+2026-06-11 10:42:13,599  INFO      optionking.risk — [LIVE] Target hit NIFTY16JUN26C23200: ltp=23202.90 target=200.72
+2026-06-11 10:42:13,995  INFO      optionking.orders — SELL NIFTY16JUN26C23200 qty=65 reason=target | OrderID=26061100149530
+2026-06-11 10:42:14,179  INFO      optionking.risk — Trade PnL: ₹1498152.50 | Daily PnL: ₹1498152.50
+2026-06-11 11:17:11,028  INFO      optionking.s3_range — S3 NIFTY: middle bias (close=23181.7 mid=23143.0) — skip day
+2026-06-11 11:17:11,256  INFO      optionking.s3_range — S3 BANKNIFTY: middle bias (close=55135.8 mid=55032.5) — skip day
+2026-06-11 11:17:11,504  INFO      optionking.s3_range — S3 AXISBANK FH range 20.2 < 120 — skip day
+2026-06-11 11:17:11,728  INFO      optionking.s3_range — S3 SUNPHARMA FH range 16.2 < 120 — skip day
+2026-06-11 11:17:11,898  INFO      optionking.s3_range — S3 HDFCBANK FH range 5.9 < 120 — skip day
+2026-06-11 11:29:57,592  INFO      optionking.s10_scalp — S10 Scalp signal HDFCBANK: CE | VWAP=743.0 RSI=56.1 EMA9=743.5 EMA21=743.4
+2026-06-11 11:29:57,592  INFO      optionking.main — [11:29:54] *** SIGNAL: S10_SCALP | HDFCBANK ***
+2026-06-11 11:29:57,837  ERROR     optionking.market_data — No hardcoded token for HDFCBANK
+2026-06-11 11:29:57,838  ERROR     optionking.orders — Empty option chain for HDFCBANK
+2026-06-11 11:31:01,125  INFO      optionking.s10_scalp — S10 Scalp signal HDFCBANK: CE | VWAP=743.0 RSI=56.1 EMA9=743.5 EMA21=743.4
+2026-06-11 11:31:01,125  INFO      optionking.main — [11:30:57] *** SIGNAL: S10_SCALP | HDFCBANK ***
+2026-06-11 11:31:01,375  ERROR     optionking.market_data — No hardcoded token for HDFCBANK
+2026-06-11 11:31:01,376  ERROR     optionking.orders — Empty option chain for HDFCBANK
+2026-06-11 12:50:37,051  INFO      optionking.main — =================================================================
+2026-06-11 12:50:37,052  INFO      optionking.main —   OptionKing Live Bot — 4 Active Strategies
+2026-06-11 12:50:37,052  INFO      optionking.main —   Strategies   : ['S1_ORB', 'S2_VWAP', 'S3_RANGE', 'S10_SCALP']
+2026-06-11 12:50:37,052  INFO      optionking.main —   Instruments  : ['NIFTY', 'BANKNIFTY', 'AXISBANK', 'SUNPHARMA', 'HDFCBANK']
+2026-06-11 12:50:37,052  INFO      optionking.main —   Lot sizes    : Nifty=65  BankNifty=30
+2026-06-11 12:50:37,052  INFO      optionking.main —   Capital      : ₹100,000
+2026-06-11 12:50:37,052  INFO      optionking.main —   Max trades/day: 2  |  Max daily loss: 3.0%
+2026-06-11 12:50:37,052  INFO      optionking.main — =================================================================
+2026-06-11 12:50:37,052  INFO      optionking.risk — Daily risk counters reset. Max loss: ₹3000  Max trades: 2
+2026-06-11 12:50:37,052  INFO      optionking.auth — Using stored OAuth access token
+2026-06-11 12:50:37,052  INFO      optionking.auth — Authenticated via OAuth as FN221320
+2026-06-11 12:50:37,264  INFO      optionking.s1_orb — S1 NIFTY ORB: high=23172.8 low=23072.0 range=100.8 bias=up
+2026-06-11 12:50:37,452  INFO      optionking.s1_orb — S1 ORB NIFTY CE signal: close=23273.3 ORH=23172.8 ORL=23072.0 bias=up
+2026-06-11 12:50:37,452  INFO      optionking.main — [12:50:37] *** SIGNAL: S1_ORB | NIFTY ***
+2026-06-11 12:50:49,822  INFO      optionking.orders — BUY NIFTY16JUN26C23300 qty=65 price=153.35 SL=107.34 Target=199.35 [S1_ORB] OrderID=26061100287515
+2026-06-11 12:50:49,832  INFO      optionking.risk — Trade opened. Trades today: 1 / 2
+2026-06-11 12:50:49,833  INFO      optionking.main — [12:50:37] Trade opened: NIFTY16JUN26C23300 CE qty=65
+2026-06-11 12:50:51,985  INFO      optionking.s3_range — S3 NIFTY: middle bias (close=23181.7 mid=23143.0) — skip day
+2026-06-11 12:50:52,277  INFO      optionking.s3_range — S3 BANKNIFTY: middle bias (close=55135.8 mid=55032.5) — skip day
+2026-06-11 12:50:52,493  INFO      optionking.s3_range — S3 AXISBANK FH range 20.2 < 120 — skip day
+2026-06-11 12:50:52,718  INFO      optionking.s3_range — S3 SUNPHARMA FH range 16.2 < 120 — skip day
+2026-06-11 12:50:52,951  INFO      optionking.s3_range — S3 HDFCBANK FH range 5.9 < 120 — skip day
+2026-06-11 13:22:40,914  INFO      optionking.s10_scalp — S10 Scalp signal AXISBANK: PE | VWAP=1327.7 RSI=36.5 EMA9=1331.6 EMA21=1332.1
+2026-06-11 13:22:40,915  INFO      optionking.main — [13:22:38] *** SIGNAL: S10_SCALP | AXISBANK ***
+2026-06-11 13:22:41,181  ERROR     optionking.market_data — No hardcoded token for AXISBANK
+2026-06-11 13:22:41,182  ERROR     optionking.orders — Empty option chain for AXISBANK
+2026-06-11 13:23:44,388  INFO      optionking.s10_scalp — S10 Scalp signal BANKNIFTY: PE | VWAP=55267.5 RSI=39.2 EMA9=55390.9 EMA21=55392.4
+2026-06-11 13:23:44,389  INFO      optionking.main — [13:23:42] *** SIGNAL: S10_SCALP | BANKNIFTY ***
+2026-06-11 13:23:50,301  ERROR     optionking.market_data — get_option_chain: no strikes found for BANKNIFTY 24JUN26
+2026-06-11 13:23:50,302  ERROR     optionking.orders — Empty option chain for BANKNIFTY
+2026-06-11 13:23:50,774  INFO      optionking.s10_scalp — S10 Scalp signal AXISBANK: PE | VWAP=1327.7 RSI=35.6 EMA9=1331.5 EMA21=1332.1
+2026-06-11 13:23:50,774  INFO      optionking.main — [13:23:42] *** SIGNAL: S10_SCALP | AXISBANK ***
+2026-06-11 13:23:50,998  ERROR     optionking.market_data — No hardcoded token for AXISBANK
+2026-06-11 13:23:50,999  ERROR     optionking.orders — Empty option chain for AXISBANK
+2026-06-11 13:24:54,990  INFO      optionking.s10_scalp — S10 Scalp signal AXISBANK: PE | VWAP=1327.7 RSI=37.1 EMA9=1331.7 EMA21=1332.2
+2026-06-11 13:24:54,990  INFO      optionking.main — [13:24:52] *** SIGNAL: S10_SCALP | AXISBANK ***
+2026-06-11 13:24:55,227  ERROR     optionking.market_data — No hardcoded token for AXISBANK
+2026-06-11 13:24:55,228  ERROR     optionking.orders — Empty option chain for AXISBANK
+2026-06-11 13:27:01,226  INFO      optionking.s10_scalp — S10 Scalp signal BANKNIFTY: PE | VWAP=55267.2 RSI=38.6 EMA9=55363.0 EMA21=55379.9
+2026-06-11 13:27:01,226  INFO      optionking.main — [13:26:59] *** SIGNAL: S10_SCALP | BANKNIFTY ***
+2026-06-11 13:27:06,879  ERROR     optionking.market_data — get_option_chain: no strikes found for BANKNIFTY 24JUN26
+2026-06-11 13:27:06,879  ERROR     optionking.orders — Empty option chain for BANKNIFTY
+2026-06-11 13:28:10,063  INFO      optionking.s10_scalp — S10 Scalp signal BANKNIFTY: PE | VWAP=55267.3 RSI=40.0 EMA9=55367.3 EMA21=55381.8
+2026-06-11 13:28:10,064  INFO      optionking.main — [13:28:07] *** SIGNAL: S10_SCALP | BANKNIFTY ***
+2026-06-11 13:28:16,108  ERROR     optionking.market_data — get_option_chain: no strikes found for BANKNIFTY 24JUN26
+2026-06-11 13:28:16,109  ERROR     optionking.orders — Empty option chain for BANKNIFTY
+2026-06-11 13:47:38,605  INFO      optionking.main — =================================================================
+2026-06-11 13:47:38,605  INFO      optionking.main —   OptionKing Live Bot — 4 Active Strategies
+2026-06-11 13:47:38,605  INFO      optionking.main —   Strategies   : ['S1_ORB', 'S2_VWAP', 'S3_RANGE', 'S10_SCALP']
+2026-06-11 13:47:38,605  INFO      optionking.main —   Instruments  : ['NIFTY', 'BANKNIFTY', 'AXISBANK', 'SUNPHARMA', 'HDFCBANK']
+2026-06-11 13:47:38,605  INFO      optionking.main —   Lot sizes    : Nifty=65  BankNifty=30
+2026-06-11 13:47:38,605  INFO      optionking.main —   Capital      : ₹100,000
+2026-06-11 13:47:38,605  INFO      optionking.main —   Max trades/day: 2  |  Max daily loss: 3.0%
+2026-06-11 13:47:38,605  INFO      optionking.main — =================================================================
+2026-06-11 13:47:38,605  INFO      optionking.risk — Daily risk counters reset. Max loss: ₹3000  Max trades: 2
+2026-06-11 13:47:38,606  INFO      optionking.auth — Using stored OAuth access token
+2026-06-11 13:47:38,606  INFO      optionking.auth — Authenticated via OAuth as FN221320
+2026-06-11 13:50:16,382  INFO      optionking.main — =================================================================
+2026-06-11 13:50:16,382  INFO      optionking.main —   OptionKing Live Bot — 4 Active Strategies
+2026-06-11 13:50:16,382  INFO      optionking.main —   Strategies   : ['S1_ORB', 'S2_VWAP', 'S3_RANGE', 'S10_SCALP']
+2026-06-11 13:50:16,382  INFO      optionking.main —   Instruments  : ['NIFTY', 'BANKNIFTY', 'AXISBANK', 'SUNPHARMA', 'HDFCBANK']
+2026-06-11 13:50:16,382  INFO      optionking.main —   Lot sizes    : Nifty=65  BankNifty=30
+2026-06-11 13:50:16,382  INFO      optionking.main —   Capital      : ₹100,000
+2026-06-11 13:50:16,382  INFO      optionking.main —   Max trades/day: 2  |  Max daily loss: 3.0%
+2026-06-11 13:50:16,382  INFO      optionking.main — =================================================================
+2026-06-11 13:50:16,382  INFO      optionking.risk — Daily risk counters reset. Max loss: ₹3000  Max trades: 2
+2026-06-11 13:50:16,382  INFO      optionking.auth — Using stored OAuth access token
+2026-06-11 13:50:16,383  INFO      optionking.auth — Authenticated via OAuth as FN221320
+2026-06-11 15:20:24,153  INFO      optionking.main — [15:20:24] Square-off time — exiting all open positions.
+2026-06-11 15:20:55,289  INFO      optionking.main — [15:20:55] Square-off time — exiting all open positions.
+2026-06-12 09:00:55,355  INFO      optionking.risk — Daily risk counters reset. Max loss: ₹3000  Max trades: 2
+2026-06-12 09:00:55,356  INFO      optionking.main — New trading day — daily counters reset.

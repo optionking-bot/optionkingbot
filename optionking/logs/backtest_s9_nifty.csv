@@ -1,0 +1,4 @@
+date,direction,option_type,sweep_level,sweep_price,entry_time,exit_time,entry_spot,exit_spot,vix,use_itm,adx,t1_hit,exit_reason,opt_premium,sl_pct,opt_pnl_pts,opt_pnl_rs,result,month
+2026-03-11,DOWN,PE,swing_low,23954.2,13:15,13:25,23930.7,23980.65,21.1,True,58.2,False,SL,119.65,19.8,-23.72,-592.88,LOSS,2026-03
+2026-04-28,DOWN,PE,swing_high,24040.45,13:35,14:50,23999.65,24045.75,18.0,True,25.9,False,SL,120.0,25.0,-30.0,-749.99,LOSS,2026-04
+2026-05-22,UP,CE,swing_high,23797.85,11:45,12:20,23807.7,23775.6,17.9,True,37.5,False,SL,119.04,18.0,-21.43,-535.67,LOSS,2026-05
